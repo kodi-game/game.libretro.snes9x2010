@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.snes9x2010\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2016-12-26 21:46i\n"
-"PO-Revision-Date: 2026-12-18 17:27+0000\n"
+"PO-Revision-Date: 2026-12-18 18:03+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-snes9x2010/es_es/>\n"
 "Language: es_es\n"
@@ -51,19 +51,19 @@ msgstr "Umbral de Salto de Fotogramas (%)"
 
 msgctxt "#30007"
 msgid "SuperFX Overclock"
-msgstr "SuperFX Overclock"
+msgstr "Overclock de SuperFX"
 
 msgctxt "#30008"
 msgid "Reduce Slowdown (Hack, Unsafe)"
-msgstr "Reducir Desaceleración (hack, inseguro)"
+msgstr "Reducir Ralentizaciones (Hack, Inseguro)"
 
 msgctxt "#30009"
 msgid "Reduce Flickering (Hack, Unsafe)"
-msgstr "Reducir Parpadeo (hack, inseguro)"
+msgstr "Reducir Parpadeo (Hack, Inseguro)"
 
 msgctxt "#30010"
 msgid "Block Invalid VRAM Access (Restart)"
-msgstr "Bloqueo Acceso Inválido VRAM (Reiniciar)"
+msgstr "Bloquear Acceso Inválido a la VRAM (Reiniciar)"
 
 msgctxt "#30012"
 msgid "Mode 7 - Bilinear Filter"
@@ -71,7 +71,7 @@ msgstr "Modo 7 - Filtro Bilineal"
 
 msgctxt "#30013"
 msgid "Audio Interpolation (Inaccurate)"
-msgstr "Interpolación de Audio (Incorrecto)"
+msgstr "Interpolación de Audio (Imprecisa)"
 
 msgctxt "#30014"
 msgid "MSU-1 Enhanced Audio"
@@ -79,7 +79,7 @@ msgstr "Audio Mejorado MSU-1"
 
 msgctxt "#30015"
 msgid "SuperFX Cycle Accuracy"
-msgstr "Precisión de Ciclo SuperFX"
+msgstr "Precisión de Ciclo de SuperFX"
 
 msgctxt "#30016"
 msgid "Mode 7 - Hires"
@@ -87,15 +87,15 @@ msgstr "Modo 7 - Alta Resolución"
 
 msgctxt "#30017"
 msgid "Pseudo-Hires Blending"
-msgstr "Mezcla Pseudo-Alta Resolución"
+msgstr "Mezcla de Pseudoalta Resolución"
 
 msgctxt "#30018"
 msgid "SuperFX Timing Model (Experimental)"
-msgstr "Modelo de Sincronización SuperFX (Experimental)"
+msgstr "Modelo de Temporización de SuperFX (Experimental)"
 
 msgctxt "#30019"
 msgid "Specify which region the system is from. 'PAL' is 50hz, 'NTSC' is 60hz. Games will run faster or slower than normal if the incorrect region is selected."
-msgstr ""
+msgstr "Especifica la región del sistema. 'PAL' es 50hz y 'NTSC' es 60hz. Si se selecciona una región incorrecta, los juegos funcionarán más rápido o más lento de lo normal."
 
 msgctxt "#30020"
 msgid "Auto"
@@ -103,175 +103,175 @@ msgstr "Automático"
 
 msgctxt "#30021"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30022"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30023"
 msgid "Choose how each SNES voice's pitch is interpolated. 'Gaussian' matches real hardware. 'Cubic' is brighter and less muffled, but does not match hardware and does not undo BRR sample compression. 'Sinc' is the sharpest/brightest (8-tap) and the most CPU-intensive."
-msgstr ""
+msgstr "Permite elegir cómo se interpola el tono de cada voz de la SNES. 'Gaussiano' coincide con el hardware real. 'Cúbico' es más brillante y menos apagado, pero no coincide con el hardware ni deshace la compresión de muestras BRR. 'Sinc' es el más nítido/brillante (8 taps) y el que más CPU consume."
 
 msgctxt "#30024"
 msgid "Gaussian (Accurate)"
-msgstr ""
+msgstr "Gaussiano (Preciso)"
 
 msgctxt "#30025"
 msgid "Cubic (Brighter)"
-msgstr ""
+msgstr "Cúbico (Más Brillante)"
 
 msgctxt "#30026"
 msgid "Sinc (Sharpest)"
-msgstr ""
+msgstr "Sinc (Más Nítido)"
 
 msgctxt "#30027"
 msgid "Run the entire audio pipeline at 44.1 kHz for MSU-1 games. When disabled, MSU-1's 44.1 kHz PCM stream is decimated to the SNES's native ~32 kHz before output with no anti-alias filtering, folding the track's top octave into the audible band as slight hiss. When enabled, the SPC sound is resampled up to 44.1 kHz and the MSU-1 stream passes through bit-exactly at its native rate. Has no effect on non-MSU-1 games. Changing this takes effect on the next content load."
-msgstr ""
+msgstr "Ejecuta toda la cadena de audio a 44.1 kHz en los juegos MSU-1. Si se desactiva, el flujo PCM de 44.1 kHz del MSU-1 se diezma a los ~32 kHz nativos de la SNES antes de la salida sin filtrado antialiasing, lo que pliega la octava superior de la pista en la banda audible como un ligero siseo. Si se activa, el sonido SPC se remuestrea a 44.1 kHz y el flujo MSU-1 pasa sin alteraciones bit a bit a su frecuencia nativa. No tiene efecto en juegos sin MSU-1. El cambio surte efecto en la siguiente carga de contenido."
 
 msgctxt "#30028"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr ""
+msgstr "Permite elegir la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está en 'Proporcionada por el núcleo' en los ajustes de Vídeo."
 
 msgctxt "#30029"
 msgid "Uncorrected"
-msgstr ""
+msgstr "Sin Corregir"
 
 msgctxt "#30030"
 msgid "Apply a video filter to mimic various NTSC TV signals."
-msgstr ""
+msgstr "Aplica un filtro de vídeo que imita distintas señales de televisión NTSC."
 
 msgctxt "#30031"
 msgid "Monochrome"
-msgstr ""
+msgstr "Monocromo"
 
 msgctxt "#30032"
 msgid "RF"
-msgstr ""
+msgstr "RF"
 
 msgctxt "#30033"
 msgid "Composite"
-msgstr ""
+msgstr "Compuesto"
 
 msgctxt "#30034"
 msgid "S-Video"
-msgstr ""
+msgstr "S-Video"
 
 msgctxt "#30035"
 msgid "RGB"
-msgstr ""
+msgstr "RGB"
 
 msgctxt "#30036"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilises the 'Frameskip Threshold (%)' setting."
-msgstr ""
+msgstr "Omite fotogramas para evitar el vaciado del búfer de audio (chasquidos). Mejora el rendimiento a costa de la fluidez visual. 'Automático' omite fotogramas cuando lo indica el frontend. 'Manual' usa el ajuste 'Umbral de Salto de Fotogramas (%)'."
 
 msgctxt "#30037"
 msgid "Manual"
-msgstr ""
+msgstr "Manual"
 
 msgctxt "#30038"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr ""
+msgstr "Cuando 'Salto de Fotogramas' está en 'Manual', especifica el umbral de ocupación del búfer de audio (porcentaje) por debajo del cual se omiten fotogramas. Los valores más altos reducen el riesgo de chasquidos haciendo que se omitan fotogramas con más frecuencia."
 
 msgctxt "#30039"
 msgid "Blends adjacent column pairs in pseudo-hires frames to reproduce the composite-video softening that some games rely on for fake transparency effects (waterfalls, glass, fog: Kirby's Dream Land 3, Jurassic Park). Applies a 2-tap horizontal average to the finished 512 px frame while keeping the full hires resolution; it does not reduce the image to 256 px. Affects only frames that actually use pseudo-hires; native and true Mode 5/6 hires output is unchanged. Ignored when the Blargg NTSC filter is active, since that already simulates the same softening. Default off."
-msgstr ""
+msgstr "Mezcla los pares de columnas adyacentes en los fotogramas de pseudoalta resolución para reproducir el suavizado del vídeo compuesto del que dependen algunos juegos para crear falsos efectos de transparencia (cascadas, cristal, niebla: Kirby's Dream Land 3, Jurassic Park). Aplica una media horizontal de 2 taps al fotograma final de 512 px manteniendo toda la alta resolución; no reduce la imagen a 256 px. Solo afecta a los fotogramas que usan realmente pseudoalta resolución; la salida nativa y la de alta resolución real de los Modos 5/6 no cambian. Se ignora si el filtro Blargg NTSC está activo, porque ya simula el mismo suavizado. Desactivado por defecto."
 
 msgctxt "#30040"
 msgid "Emulation Hacks"
-msgstr ""
+msgstr "Hacks de Emulación"
 
 msgctxt "#30041"
 msgid "Configure processor overclocking and emulation accuracy parameters affecting low-level performance and compatibility."
-msgstr ""
+msgstr "Configura el overclocking del procesador y los parámetros de precisión de la emulación que afectan al rendimiento y la compatibilidad de bajo nivel."
 
 msgctxt "#30042"
 msgid "Overclock or underclock the SuperFX chip. This may improve the framerate and playability of games that use SuperFX."
-msgstr ""
+msgstr "Aumenta o reduce la frecuencia del chip SuperFX. Puede mejorar la tasa de fotogramas y la jugabilidad de los juegos que usan SuperFX."
 
 msgctxt "#30043"
 msgid "Overclock SNES CPU. May cause games to crash! Use 'Light' for shorter loading times, 'Compatible' for most games exhibiting slowdown and 'Max' only if absolutely required (Gradius 3, Super R-type...)."
-msgstr ""
+msgstr "Hace overclock a la CPU de la SNES. ¡Puede hacer que los juegos se cuelguen! Usar 'Ligero' para acortar los tiempos de carga, 'Compatible' para la mayoría de los juegos con ralentizaciones y 'Máximo' solo si es imprescindible (Gradius 3, Super R-type...)."
 
 msgctxt "#30044"
 msgid "Light"
-msgstr ""
+msgstr "Ligero"
 
 msgctxt "#30045"
 msgid "Compatible"
-msgstr ""
+msgstr "Compatible"
 
 msgctxt "#30046"
 msgid "Max"
-msgstr ""
+msgstr "Máximo"
 
 msgctxt "#30047"
 msgid "'Legacy' keeps the shipped per-line budgets (including the cycle-accuracy toggle below). 'Hardware-derived' charges each instruction its approximate real GSU cycle cost (cache-aware fetches, 5-cycle memory accesses, amortized plot flushes), matching ares/MiSTer wait states; backported from mainline Snes9x. When set to 'Hardware-derived', the cycle-accuracy toggle is ignored. Works together with the SuperFX Overclock option."
-msgstr ""
+msgstr "'Heredado' mantiene los presupuestos por línea originales (incluida la opción de precisión de ciclo de abajo). 'Derivado del Hardware' aplica a cada instrucción su coste aproximado real en ciclos del GSU (lecturas con caché, accesos a memoria de 5 ciclos, vaciados de plot amortizados), igual que los estados de espera de ares/MiSTer; adaptado desde la versión principal de Snes9x. Con 'Derivado del Hardware' se ignora la opción de precisión de ciclo. Funciona junto con la opción Overclock de SuperFX."
 
 msgctxt "#30048"
 msgid "Legacy"
-msgstr ""
+msgstr "Heredado"
 
 msgctxt "#30049"
 msgid "Hardware-derived"
-msgstr ""
+msgstr "Derivado del Hardware"
 
 msgctxt "#30050"
 msgid "Charge each SuperFX (GSU) instruction an approximate hardware cycle cost (multiplies, RAM/ROM access, plots) rather than a flat per-instruction budget, for more hardware-like GSU timing. Set to 'disabled' for the legacy instruction-count behaviour. Works together with the SuperFX overclock option."
-msgstr ""
+msgstr "Aplica a cada instrucción del SuperFX (GSU) un coste aproximado en ciclos de hardware (multiplicaciones, accesos a RAM/ROM, plots) en lugar de un presupuesto fijo por instrucción, para una temporización del GSU más parecida al hardware. Poner en 'desactivado' para el comportamiento heredado basado en el recuento de instrucciones. Funciona junto con la opción de overclock de SuperFX."
 
 msgctxt "#30051"
 msgid "Increases number of sprites that can be drawn simultaneously on screen."
-msgstr ""
+msgstr "Aumenta el número de sprites que se pueden dibujar a la vez en pantalla."
 
 msgctxt "#30052"
 msgid "Some homebrew/ROM hacks require this option to be disabled for correct operation."
-msgstr ""
+msgstr "Algunos homebrew/hacks de ROM requieren desactivar esta opción para funcionar correctamente."
 
 msgctxt "#30053"
 msgid "Render Mode 7 backgrounds at higher resolution. 2x renders at 512 px (smoother diagonals); 4x renders at 1024 px (smoothest, more expensive). The 2x_hv / 4x_hv variants additionally double the output vertically (448 rows) via an end-of-frame bilinear-Y average of adjacent rendered rows; HUD / sprites / non-M7 layers are row-duplicated. Smooths row-to-row transitions on Mode 7 ground textures but does not add per-line detail (the M7 plane still samples at 224 source rows). Affects only Mode 7 (driving / racing / overhead-rotation games). Other modes are unchanged. Default off."
-msgstr ""
+msgstr "Renderiza los fondos de Modo 7 a mayor resolución. 2x renderiza a 512 px (diagonales más suaves); 4x renderiza a 1024 px (lo más suave, más costoso). Las variantes 2x_hv / 4x_hv duplican además la salida en vertical (448 filas) mediante una media bilineal en Y de las filas renderizadas adyacentes al final del fotograma; el HUD / los sprites / las capas que no son M7 se duplican por filas. Suaviza las transiciones entre filas en las texturas de suelo del Modo 7, pero no añade detalle por línea (el plano M7 sigue muestreando 224 filas de origen). Solo afecta al Modo 7 (juegos de conducción / carreras / rotación cenital). Los demás modos no cambian. Desactivado por defecto."
 
 msgctxt "#30054"
 msgid "Apply bilinear filtering to Mode 7 backgrounds. Stable: blends along the X axis only with floor-Y sampling. Robust against high-contrast horizontal banding (rainbow rings, palette-rotation effects); recommended default. Smooth: 4-corner bilinear with a row-contrast guard that falls back to stable behaviour on high-contrast row pairs (avoids muddy seams on content like the Tiny Toons title screen). More aggressive smoothing along both axes; somewhat more expensive than stable. Independent of the Hires option; works at native, 2x and 4x."
-msgstr ""
+msgstr "Aplica filtrado bilineal a los fondos de Modo 7. Estable: mezcla solo en el eje X con muestreo Y redondeado hacia abajo. Resistente al bandeado horizontal de alto contraste (anillos de arcoíris, efectos de rotación de paleta); valor recomendado por defecto. Suave: bilineal de 4 esquinas con una protección de contraste entre filas que vuelve al comportamiento estable en pares de filas de alto contraste (evita uniones borrosas en contenido como la pantalla de título de Tiny Toons). Suavizado más agresivo en ambos ejes; algo más costoso que estable. Independiente de la opción Alta Resolución; funciona en nativo, 2x y 4x."
 
 msgctxt "#30055"
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 msgctxt "#30056"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30057"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30058"
 msgid "2x_hv"
-msgstr ""
+msgstr "2x_hv"
 
 msgctxt "#30059"
 msgid "4x_hv"
-msgstr ""
+msgstr "4x_hv"
 
 msgctxt "#30060"
 msgid "stable"
-msgstr ""
+msgstr "estable"
 
 msgctxt "#30061"
 msgid "smooth"
-msgstr ""
+msgstr "suave"
 
 msgctxt "#30062"
 msgid "Threaded Renderer"
-msgstr ""
+msgstr "Renderizador por Hilos"
 
 msgctxt "#30063"
 msgid "Draw the picture on a second thread, a scanline range at a time, while the CPU runs on. Output is identical either way. Worth it where there is a spare core to draw on; on a single-core machine it only adds the cost of handing work across. Changing this takes effect on the next content load."
-msgstr ""
+msgstr "Dibuja la imagen en un segundo hilo, por rangos de scanlines, mientras la CPU sigue ejecutándose. La salida es idéntica en ambos casos. Merece la pena si hay un núcleo de CPU libre para dibujar; en una máquina de un solo núcleo solo añade el coste de repartir el trabajo. El cambio surte efecto en la siguiente carga de contenido."
 
 #~ msgctxt "#30003"
 #~ msgid "Set Autofire Pulse"
